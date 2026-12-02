@@ -1,0 +1,9 @@
+{
+  "previews": {
+    // ...
+    "vars": {
+      "OOPS_PROXY": "https://github.com/WaykeYu/oops"
+    },
+    // ...
+  }
+}
