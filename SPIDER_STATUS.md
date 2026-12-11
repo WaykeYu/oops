@@ -1,104 +1,104 @@
 # 🕷️ 影音網站爬蟲有效性檢測與歸檔報告
 
-> **檢測時間**：`2026-12-10 16:38:49 UTC`  
+> **檢測時間**：`2026-12-11 17:53:37 UTC`  
 
-> **總體概況**：檢測 **252** 個檔案 ｜ ✅ 正常：**60** ｜ ⚠️ 警告：**50** ｜ ❌ 失效/已隔離：**142** ｜ **可用率：43.65%**
+> **總體概況**：檢測 **252** 個檔案 ｜ ✅ 正常：**60** ｜ ⚠️ 警告：**51** ｜ ❌ 失效/已隔離：**141** ｜ **可用率：44.05%**
 
 ### 📊 分類統計
 
-- **Python (`py/`)**：共 **139** 個 ｜ 可用 **65** ｜ 失效已移至 NG **74** ｜ 可用率 **46.76%**
+- **Python (`py/`)**：共 **139** 個 ｜ 可用 **66** ｜ 失效已移至 NG **73** ｜ 可用率 **47.48%**
 - **JavaScript (`js/`)**：共 **113** 個 ｜ 可用 **45** ｜ 失效已移至 NG **68** ｜ 可用率 **39.82%**
 
 ### 📝 詳細檢測結果
 
 | 類型 | 原檔案路徑 | 狀態 | 耗時 (ms) | 檢測與處理資訊 |
 | :---: | :--- | :---: | :---: | :--- |
-| JS | `js/3Q影视.js` | ✅ 正常 | 490 | 站點可連線 (HTTP 200): https://qqqys.com |
-| JS | `js/3Q影视_Wv.js` | ✅ 正常 | 1090 | 站點可連線 (HTTP 200): https://qqqys.com |
-| JS | `js/4khdr.js` | ✅ 正常 | 2384 | 站點可連線 (HTTP 200): https://www.4khdr.cn |
-| JS | `js/88ball.js` | ✅ 正常 | 4219 | 站點可連線 (HTTP 200): http://www.88kanqiu.cc |
-| JS | `js/B站.js` | ✅ 正常 | 1092 | 站點可連線 (HTTP 200): https://www.bilibili.com |
+| JS | `js/4khdr.js` | ✅ 正常 | 2832 | 站點可連線 (HTTP 200): https://www.4khdr.cn |
+| JS | `js/88ball.js` | ✅ 正常 | 5349 | 站點可連線 (HTTP 200): http://www.88kanqiu.cc |
+| JS | `js/B站.js` | ✅ 正常 | 954 | 站點可連線 (HTTP 200): https://www.bilibili.com |
 | JS | `js/apple.js` | ✅ 正常 | 211 | 站點可連線 (HTTP 200): http://asp.xpgtv.com |
-| JS | `js/ddys.js` | ✅ 正常 | 863 | 站點可連線 (HTTP 200): https://ddys.wiki |
-| JS | `js/dydhhy.js` | ✅ 正常 | 1229 | 站點可連線 (HTTP 200): http://www.dydhhy.com |
-| JS | `js/dygang.js` | ✅ 正常 | 85 | 站點可連線 (HTTP 200): https://www.dygang.tv |
-| JS | `js/huya.js` | ✅ 正常 | 137 | 站點可連線 (HTTP 200): https://www.huya.com |
-| JS | `js/kkpans.js` | ✅ 正常 | 439 | 站點可連線 (HTTP 200): https://www.kkpans.com |
-| JS | `js/lx-music.js` | ✅ 正常 | 1201 | 站點可連線 (HTTP 200): https://88.lxmusic.xn--fiqs8s |
-| JS | `js/meijumi.js` | ✅ 正常 | 713 | 站點可連線 (HTTP 200): https://www.meijumi.net |
-| JS | `js/meow.js` | ✅ 正常 | 717 | 站點可連線 (HTTP 200): https://meow.tg |
-| JS | `js/rrdyw.js` | ✅ 正常 | 602 | 站點可連線 (HTTP 200): https://www.rrdynb.com |
-| JS | `js/ss/xp天堂.js` | ✅ 正常 | 180 | 站點可連線 (HTTP 200): https://dzsx5k01kgm6y.cloudfront.net |
-| JS | `js/tuxiaobei.js` | ✅ 正常 | 1045 | 站點可連線 (HTTP 200): https://www.tuxiaobei.com |
-| JS | `js/tzfile.js` | ✅ 正常 | 413 | 站點可連線 (HTTP 200): https://t-rex.tzfile.com |
-| JS | `js/xb6v.js` | ✅ 正常 | 1060 | 站點可連線 (HTTP 200): http://www.xb6v.com |
-| JS | `js/xiaosa/js/88看球.js` | ✅ 正常 | 3953 | 站點可連線 (HTTP 200): http://www.88kanqiu.cc |
-| JS | `js/xiaosa/js/人人电影网.js` | ✅ 正常 | 496 | 站點可連線 (HTTP 200): https://www.rrdynb.com |
-| JS | `js/xiaosa/js/全盘.js` | ✅ 正常 | 993 | 站點可連線 (HTTP 200): https://so.yuneu.com/ |
-| JS | `js/xiaosa/js/动画片大全.js` | ✅ 正常 | 1306 | 站點可連線 (HTTP 200): https://www.dhpdq2.com/ |
-| JS | `js/xiaosa/js/奇米动漫.js` | ✅ 正常 | 221 | 站點可連線 (HTTP 200): http://www.qimiqimi.net |
-| JS | `js/xiaosa/js/异世界.js` | ✅ 正常 | 223 | 站點可連線 (HTTP 200): https://www.dmmiku.com/ |
-| JS | `js/xiaosa/js/校长.js` | ✅ 正常 | 513 | 站點可連線 (HTTP 200): https://xzyshd.com |
-| JS | `js/xiaosa/js/爱动漫.js` | ✅ 正常 | 313 | 站點可連線 (HTTP 200): https://bgm.girigirilove.com |
-| JS | `js/xiaosa/js/花子动漫.js` | ✅ 正常 | 602 | 站點可連線 (HTTP 200): https://www.huazidm.com |
-| JS | `js/xiaosa/js/路漫漫.js` | ✅ 正常 | 507 | 站點可連線 (HTTP 200): https://www.lmm85.com |
-| JS | `js/xzys.js` | ✅ 正常 | 1226 | 站點可連線 (HTTP 200): https://xzys.fun |
-| JS | `js/yyets.js` | ✅ 正常 | 260 | 站點可連線 (HTTP 200): https://yyets.click |
-| JS | `js/低端影视.js` | ✅ 正常 | 1003 | 站點可連線 (HTTP 200): https://www.ddys.run |
-| JS | `js/嘀嗒影视.js` | ✅ 正常 | 970 | 站點可連線 (HTTP 200): https://www.didahd.pro/ |
-| JS | `js/央视频.js` | ✅ 正常 | 623 | 站點可連線 (HTTP 200): https://m.yangshipin.cn/ |
-| JS | `js/子子影视.js` | ✅ 正常 | 116 | 站點可連線 (HTTP 200): https://www.rebozj.pro |
-| JS | `js/新韩剧网.js` | ✅ 正常 | 914 | 站點可連線 (HTTP 200): https://www.hanju7.com |
-| JS | `js/欧乐影院.js` | ✅ 正常 | 124 | 站點可連線 (HTTP 200): https://www.oleol.com/ |
-| JS | `js/注视影视.js` | ✅ 正常 | 2496 | 站點可連線 (HTTP 200): https://gaze.run/ |
-| JS | `js/热播之家.js` | ✅ 正常 | 64 | 站點可連線 (HTTP 200): https://www.rebozj.pro |
-| JS | `js/聚合短剧.js` | ✅ 正常 | 1124 | 站點可連線 (HTTP 200): https://api.jkyai.top |
-| JS | `js/荐片.js` | ✅ 正常 | 1637 | 站點可連線 (HTTP 200): https://api.ztcgi.com |
-| JS | `js/金牌影视-DS.js` | ✅ 正常 | 1535 | 站點可連線 (HTTP 200): https://www.sizhengxt.com |
-| JS | `js/金牌影视.js` | ✅ 正常 | 3563 | 站點可連線 (HTTP 200): https://www.x8kb9k8.com |
-| JS | `js/飞快TV.js` | ✅ 正常 | 2079 | 站點可連線 (HTTP 200): https://feikuai.tv/ |
-| JS | `js/鬼片之家.js` | ✅ 正常 | 1684 | 站點可連線 (HTTP 200): https://www.guipian360.com |
-| JS | `js/555影视.js` | ❌ 失效 | 339 | 連線失敗 (HTTP 403): https://www.55i5m2t9p6.shop ➔ 已移至 `js/NG/555影视.js` |
-| JS | `js/97tvs.js` | ❌ 失效 | 63 | 連線失敗 (HTTPSConnectionPool(host='www.97tvs): https://www.97tvs.com ➔ 已移至 `js/NG/97tvs.js` |
-| JS | `js/aipanso.js` | ❌ 失效 | 394 | 連線失敗 (HTTP 403): https://aipanso.com ➔ 已移至 `js/NG/aipanso.js` |
-| JS | `js/cilixiong.js` | ❌ 失效 | 268 | 連線失敗 (HTTPSConnectionPool(host='www.cilix): https://www.cilixiong.com ➔ 已移至 `js/NG/cilixiong.js` |
-| JS | `js/cilixiongp.js` | ❌ 失效 | 262 | 連線失敗 (HTTPSConnectionPool(host='www.cilix): https://www.cilixiong.com ➔ 已移至 `js/NG/cilixiongp.js` |
-| JS | `js/funletu.js` | ❌ 失效 | 844 | 連線失敗 (HTTPSConnectionPool(host='v.funletu): https://v.funletu.com ➔ 已移至 `js/NG/funletu.js` |
-| JS | `js/index.config.js` | ❌ 失效 | 352 | 連線失敗 (HTTP 403): https://www.labi88.sbs ➔ 已移至 `js/NG/index.config.js` |
-| JS | `js/index.js` | ❌ 失效 | 2527 | 連線失敗 (HTTP 500): https://share-kd-njs.yun.139.com/yun-share/richlifeApp/devapp/IOutLink/ ➔ 已移至 `js/NG/index.js` |
-| JS | `js/jiyingw.js` | ❌ 失效 | 815 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.jiyingw.net ➔ 已移至 `js/NG/jiyingw.js` |
-| JS | `js/jiyingwp.js` | ❌ 失效 | 805 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.jiyingw.net ➔ 已移至 `js/NG/jiyingwp.js` |
-| JS | `js/kuba.js` | ❌ 失效 | 570 | 連線失敗 (HTTP 403): https://www.kuba222.com ➔ 已移至 `js/NG/kuba.js` |
-| JS | `js/libvio.js` | ❌ 失效 | 523 | 連線失敗 (HTTPSConnectionPool(host='tv.libvio): https://tv.libvio.cc ➔ 已移至 `js/NG/libvio.js` |
-| JS | `js/meijumip.js` | ❌ 失效 | 1224 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.meijumi.xyz ➔ 已移至 `js/NG/meijumip.js` |
-| JS | `js/mp4us.js` | ❌ 失效 | 10125 | 連線失敗 (HTTPSConnectionPool(host='www.mp4us): https://www.mp4us.com ➔ 已移至 `js/NG/mp4us.js` |
-| JS | `js/qimiao.js` | ❌ 失效 | 328 | 連線失敗 (HTTP 404): https://www.magicalsearch.top ➔ 已移至 `js/NG/qimiao.js` |
-| JS | `js/xiaosa/js/56动漫.js` | ❌ 失效 | 384 | 連線失敗 (HTTP 403): https://www.56dm.cc/ ➔ 已移至 `js/xiaosa/js/NG/56动漫.js` |
-| JS | `js/xiaosa/js/Anime1.js` | ❌ 失效 | 762 | 連線失敗 (HTTPSConnectionPool(host='anime1.me): https://anime1.me ➔ 已移至 `js/xiaosa/js/NG/Anime1.js` |
-| JS | `js/xiaosa/js/NT动漫.js` | ❌ 失效 | 52 | 連線失敗 (HTTPConnectionPool(host='www.ntdm8.): http://www.ntdm8.com ➔ 已移至 `js/xiaosa/js/NG/NT动漫.js` |
-| JS | `js/xiaosa/js/NyaFun.js` | ❌ 失效 | 253 | 連線失敗 (HTTPSConnectionPool(host='www.nyafu): https://www.nyafun.net ➔ 已移至 `js/xiaosa/js/NG/NyaFun.js` |
-| JS | `js/xiaosa/js/三六零.js` | ❌ 失效 | 732 | 連線失敗 (HTTPSConnectionPool(host='www.360ka): https://www.360kan.com ➔ 已移至 `js/xiaosa/js/NG/三六零.js` |
-| JS | `js/xiaosa/js/剧圈圈.js` | ❌ 失效 | 378 | 連線失敗 (HTTPSConnectionPool(host='www.jqqzx): https://www.jqqzx.cc/ ➔ 已移至 `js/xiaosa/js/NG/剧圈圈.js` |
-| JS | `js/xiaosa/js/动漫岛.js` | ❌ 失效 | 11318 | 連線失敗 (HTTPConnectionPool(host='www.dmd85.): http://www.dmd85.com ➔ 已移至 `js/xiaosa/js/NG/动漫岛.js` |
-| JS | `js/xiaosa/js/动漫巴士.js` | ❌ 失效 | 22 | 連線失敗 (HTTPConnectionPool(host='dm84.site'): http://dm84.site ➔ 已移至 `js/xiaosa/js/NG/动漫巴士.js` |
-| JS | `js/xiaosa/js/去看吧.js` | ❌ 失效 | 224 | 連線失敗 (HTTP 403): https://qkan8.com ➔ 已移至 `js/xiaosa/js/NG/去看吧.js` |
-| JS | `js/xiaosa/js/双星.js` | ❌ 失效 | 1622 | 連線失敗 (('Connection aborted.', RemoteDisco): https://1.star2.cn ➔ 已移至 `js/xiaosa/js/NG/双星.js` |
-| JS | `js/xiaosa/js/天堂.js` | ❌ 失效 | 53 | 連線失敗 (HTTPSConnectionPool(host='pansott.c): https://pansott.com/ ➔ 已移至 `js/xiaosa/js/NG/天堂.js` |
-| JS | `js/xiaosa/js/好看动漫.js` | ❌ 失效 | 1164 | 連線失敗 (HTTP 444): https://www.youjiula.com/ ➔ 已移至 `js/xiaosa/js/NG/好看动漫.js` |
-| JS | `js/xiaosa/js/爱弹幕.js` | ❌ 失效 | 1355 | 連線失敗 (Exceeded 30 redirects.): https://anime.girigirilove.com ➔ 已移至 `js/xiaosa/js/NG/爱弹幕.js` |
-| JS | `js/xiaosa/js/短剧全网.js` | ❌ 失效 | 10087 | 連線失敗 (HTTPConnectionPool(host='xsayang.fu): http://xsayang.fun:14710 ➔ 已移至 `js/xiaosa/js/NG/短剧全网.js` |
+| JS | `js/ddys.js` | ✅ 正常 | 989 | 站點可連線 (HTTP 200): https://ddys.wiki |
+| JS | `js/dydhhy.js` | ✅ 正常 | 695 | 站點可連線 (HTTP 200): http://www.dydhhy.com |
+| JS | `js/dygang.js` | ✅ 正常 | 217 | 站點可連線 (HTTP 200): https://www.dygang.tv |
+| JS | `js/huya.js` | ✅ 正常 | 337 | 站點可連線 (HTTP 200): https://www.huya.com |
+| JS | `js/kkpans.js` | ✅ 正常 | 424 | 站點可連線 (HTTP 200): https://www.kkpans.com |
+| JS | `js/lx-music.js` | ✅ 正常 | 942 | 站點可連線 (HTTP 200): https://88.lxmusic.xn--fiqs8s |
+| JS | `js/meijumi.js` | ✅ 正常 | 680 | 站點可連線 (HTTP 200): https://www.meijumi.net |
+| JS | `js/meow.js` | ✅ 正常 | 576 | 站點可連線 (HTTP 200): https://meow.tg |
+| JS | `js/rrdyw.js` | ✅ 正常 | 300 | 站點可連線 (HTTP 200): https://www.rrdynb.com |
+| JS | `js/ss/xp天堂.js` | ✅ 正常 | 669 | 站點可連線 (HTTP 200): https://dzsx5k01kgm6y.cloudfront.net |
+| JS | `js/tuxiaobei.js` | ✅ 正常 | 1274 | 站點可連線 (HTTP 200): https://www.tuxiaobei.com |
+| JS | `js/tzfile.js` | ✅ 正常 | 366 | 站點可連線 (HTTP 200): https://t-rex.tzfile.com |
+| JS | `js/xb6v.js` | ✅ 正常 | 1205 | 站點可連線 (HTTP 200): http://www.xb6v.com |
+| JS | `js/xiaosa/js/88看球.js` | ✅ 正常 | 5329 | 站點可連線 (HTTP 200): http://www.88kanqiu.cc |
+| JS | `js/xiaosa/js/人人电影网.js` | ✅ 正常 | 321 | 站點可連線 (HTTP 200): https://www.rrdynb.com |
+| JS | `js/xiaosa/js/全盘.js` | ✅ 正常 | 1735 | 站點可連線 (HTTP 200): https://so.yuneu.com/ |
+| JS | `js/xiaosa/js/动漫岛.js` | ✅ 正常 | 621 | 站點可連線 (HTTP 200): http://www.dmd85.com |
+| JS | `js/xiaosa/js/动漫巴士.js` | ✅ 正常 | 838 | 站點可連線 (HTTP 200): http://dm84.site |
+| JS | `js/xiaosa/js/动画片大全.js` | ✅ 正常 | 1538 | 站點可連線 (HTTP 200): https://www.dhpdq2.com/ |
+| JS | `js/xiaosa/js/奇米动漫.js` | ✅ 正常 | 111 | 站點可連線 (HTTP 200): http://www.qimiqimi.net |
+| JS | `js/xiaosa/js/异世界.js` | ✅ 正常 | 148 | 站點可連線 (HTTP 200): https://www.dmmiku.com/ |
+| JS | `js/xiaosa/js/校长.js` | ✅ 正常 | 324 | 站點可連線 (HTTP 200): https://xzyshd.com |
+| JS | `js/xiaosa/js/爱动漫.js` | ✅ 正常 | 908 | 站點可連線 (HTTP 200): https://bgm.girigirilove.com |
+| JS | `js/xiaosa/js/花子动漫.js` | ✅ 正常 | 648 | 站點可連線 (HTTP 200): https://www.huazidm.com |
+| JS | `js/xiaosa/js/路漫漫.js` | ✅ 正常 | 640 | 站點可連線 (HTTP 200): https://www.lmm85.com |
+| JS | `js/xzys.js` | ✅ 正常 | 902 | 站點可連線 (HTTP 200): https://xzys.fun |
+| JS | `js/yyets.js` | ✅ 正常 | 682 | 站點可連線 (HTTP 200): https://yyets.click |
+| JS | `js/低端影视.js` | ✅ 正常 | 788 | 站點可連線 (HTTP 200): https://www.ddys.run |
+| JS | `js/嘀嗒影视.js` | ✅ 正常 | 1844 | 站點可連線 (HTTP 200): https://www.didahd.pro/ |
+| JS | `js/央视频.js` | ✅ 正常 | 1080 | 站點可連線 (HTTP 200): https://m.yangshipin.cn/ |
+| JS | `js/子子影视.js` | ✅ 正常 | 631 | 站點可連線 (HTTP 200): https://www.rebozj.pro |
+| JS | `js/新韩剧网.js` | ✅ 正常 | 1106 | 站點可連線 (HTTP 200): https://www.hanju7.com |
+| JS | `js/欧乐影院.js` | ✅ 正常 | 246 | 站點可連線 (HTTP 200): https://www.oleol.com/ |
+| JS | `js/注视影视.js` | ✅ 正常 | 3854 | 站點可連線 (HTTP 200): https://gaze.run/ |
+| JS | `js/热播之家.js` | ✅ 正常 | 538 | 站點可連線 (HTTP 200): https://www.rebozj.pro |
+| JS | `js/聚合短剧.js` | ✅ 正常 | 1410 | 站點可連線 (HTTP 200): https://api.jkyai.top |
+| JS | `js/荐片.js` | ✅ 正常 | 1436 | 站點可連線 (HTTP 200): https://api.ztcgi.com |
+| JS | `js/金牌影视-DS.js` | ✅ 正常 | 2588 | 站點可連線 (HTTP 200): https://www.sizhengxt.com |
+| JS | `js/金牌影视.js` | ✅ 正常 | 2415 | 站點可連線 (HTTP 200): https://www.x8kb9k8.com |
+| JS | `js/飞快TV.js` | ✅ 正常 | 1912 | 站點可連線 (HTTP 200): https://feikuai.tv/ |
+| JS | `js/鬼片之家.js` | ✅ 正常 | 1932 | 站點可連線 (HTTP 200): https://www.guipian360.com |
+| JS | `js/3Q影视.js` | ❌ 失效 | 2491 | 連線失敗 (HTTP 403): https://qqqys.com ➔ 已移至 `js/NG/3Q影视.js` |
+| JS | `js/3Q影视_Wv.js` | ❌ 失效 | 2998 | 連線失敗 (HTTP 403): https://qqqys.com ➔ 已移至 `js/NG/3Q影视_Wv.js` |
+| JS | `js/555影视.js` | ❌ 失效 | 214 | 連線失敗 (HTTP 403): https://www.55i5m2t9p6.shop ➔ 已移至 `js/NG/555影视.js` |
+| JS | `js/97tvs.js` | ❌ 失效 | 105 | 連線失敗 (HTTPSConnectionPool(host='www.97tvs): https://www.97tvs.com ➔ 已移至 `js/NG/97tvs.js` |
+| JS | `js/aipanso.js` | ❌ 失效 | 371 | 連線失敗 (HTTP 403): https://aipanso.com ➔ 已移至 `js/NG/aipanso.js` |
+| JS | `js/cilixiong.js` | ❌ 失效 | 123 | 連線失敗 (HTTPSConnectionPool(host='www.cilix): https://www.cilixiong.com ➔ 已移至 `js/NG/cilixiong.js` |
+| JS | `js/cilixiongp.js` | ❌ 失效 | 162 | 連線失敗 (HTTPSConnectionPool(host='www.cilix): https://www.cilixiong.com ➔ 已移至 `js/NG/cilixiongp.js` |
+| JS | `js/funletu.js` | ❌ 失效 | 1330 | 連線失敗 (HTTPSConnectionPool(host='v.funletu): https://v.funletu.com ➔ 已移至 `js/NG/funletu.js` |
+| JS | `js/index.config.js` | ❌ 失效 | 188 | 連線失敗 (HTTP 403): https://www.labi88.sbs ➔ 已移至 `js/NG/index.config.js` |
+| JS | `js/index.js` | ❌ 失效 | 3391 | 連線失敗 (HTTP 500): https://share-kd-njs.yun.139.com/yun-share/richlifeApp/devapp/IOutLink/ ➔ 已移至 `js/NG/index.js` |
+| JS | `js/jiyingw.js` | ❌ 失效 | 247 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.jiyingw.net ➔ 已移至 `js/NG/jiyingw.js` |
+| JS | `js/jiyingwp.js` | ❌ 失效 | 383 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.jiyingw.net ➔ 已移至 `js/NG/jiyingwp.js` |
+| JS | `js/kuba.js` | ❌ 失效 | 1295 | 連線失敗 (HTTP 403): https://www.kuba222.com ➔ 已移至 `js/NG/kuba.js` |
+| JS | `js/libvio.js` | ❌ 失效 | 1209 | 連線失敗 (HTTPSConnectionPool(host='tv.libvio): https://tv.libvio.cc ➔ 已移至 `js/NG/libvio.js` |
+| JS | `js/meijumip.js` | ❌ 失效 | 487 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.meijumi.xyz ➔ 已移至 `js/NG/meijumip.js` |
+| JS | `js/mp4us.js` | ❌ 失效 | 272 | 連線失敗 (HTTPSConnectionPool(host='www.mp4us): https://www.mp4us.com ➔ 已移至 `js/NG/mp4us.js` |
+| JS | `js/qimiao.js` | ❌ 失效 | 746 | 連線失敗 (HTTP 404): https://www.magicalsearch.top ➔ 已移至 `js/NG/qimiao.js` |
+| JS | `js/xiaosa/js/56动漫.js` | ❌ 失效 | 460 | 連線失敗 (HTTP 403): https://www.56dm.cc/ ➔ 已移至 `js/xiaosa/js/NG/56动漫.js` |
+| JS | `js/xiaosa/js/Anime1.js` | ❌ 失效 | 817 | 連線失敗 (HTTPSConnectionPool(host='anime1.me): https://anime1.me ➔ 已移至 `js/xiaosa/js/NG/Anime1.js` |
+| JS | `js/xiaosa/js/NT动漫.js` | ❌ 失效 | 80 | 連線失敗 (HTTPConnectionPool(host='www.ntdm8.): http://www.ntdm8.com ➔ 已移至 `js/xiaosa/js/NG/NT动漫.js` |
+| JS | `js/xiaosa/js/NyaFun.js` | ❌ 失效 | 128 | 連線失敗 (HTTPSConnectionPool(host='www.nyafu): https://www.nyafun.net ➔ 已移至 `js/xiaosa/js/NG/NyaFun.js` |
+| JS | `js/xiaosa/js/三六零.js` | ❌ 失效 | 786 | 連線失敗 (HTTPSConnectionPool(host='www.360ka): https://www.360kan.com ➔ 已移至 `js/xiaosa/js/NG/三六零.js` |
+| JS | `js/xiaosa/js/剧圈圈.js` | ❌ 失效 | 566 | 連線失敗 (HTTPSConnectionPool(host='www.jqqzx): https://www.jqqzx.cc/ ➔ 已移至 `js/xiaosa/js/NG/剧圈圈.js` |
+| JS | `js/xiaosa/js/去看吧.js` | ❌ 失效 | 141 | 連線失敗 (HTTP 403): https://qkan8.com ➔ 已移至 `js/xiaosa/js/NG/去看吧.js` |
+| JS | `js/xiaosa/js/双星.js` | ❌ 失效 | 1279 | 連線失敗 (('Connection aborted.', RemoteDisco): https://1.star2.cn ➔ 已移至 `js/xiaosa/js/NG/双星.js` |
+| JS | `js/xiaosa/js/天堂.js` | ❌ 失效 | 78 | 連線失敗 (HTTPSConnectionPool(host='pansott.c): https://pansott.com/ ➔ 已移至 `js/xiaosa/js/NG/天堂.js` |
+| JS | `js/xiaosa/js/好看动漫.js` | ❌ 失效 | 2049 | 連線失敗 (HTTP 444): https://www.youjiula.com/ ➔ 已移至 `js/xiaosa/js/NG/好看动漫.js` |
+| JS | `js/xiaosa/js/爱弹幕.js` | ❌ 失效 | 2711 | 連線失敗 (Exceeded 30 redirects.): https://anime.girigirilove.com ➔ 已移至 `js/xiaosa/js/NG/爱弹幕.js` |
+| JS | `js/xiaosa/js/短剧全网.js` | ❌ 失效 | 10076 | 連線失敗 (HTTPConnectionPool(host='xsayang.fu): http://xsayang.fun:14710 ➔ 已移至 `js/xiaosa/js/NG/短剧全网.js` |
 | JS | `js/yyetsp.js` | ❌ 失效 | 1 | 連線失敗 (HTTPConnectionPool(host='127.0.0.1'): http://127.0.0.1:10079 ➔ 已移至 `js/NG/yyetsp.js` |
-| JS | `js/修罗影视.js` | ❌ 失效 | 291 | 連線失敗 (HTTPSConnectionPool(host='www.xlys0): https://www.xlys02.com ➔ 已移至 `js/NG/修罗影视.js` |
-| JS | `js/剧圈圈.js` | ❌ 失效 | 1163 | 連線失敗 (HTTP 404): https://www.jqqzx.top ➔ 已移至 `js/NG/剧圈圈.js` |
-| JS | `js/剧多多.js` | ❌ 失效 | 1109 | 連線失敗 (HTTP 404): https://www.jddzx.cc ➔ 已移至 `js/NG/剧多多.js` |
-| JS | `js/厂长资源.js` | ❌ 失效 | 974 | 連線失敗 (HTTP 403): https://www.czzymovie.com/ ➔ 已移至 `js/NG/厂长资源.js` |
-| JS | `js/快点播.js` | ❌ 失效 | 1214 | 連線失敗 (HTTP 404): https://www.quickvod.fun/ ➔ 已移至 `js/NG/快点播.js` |
-| JS | `js/永乐视频.js` | ❌ 失效 | 11334 | 連線失敗 (HTTP 523): https://www.ylys.tv ➔ 已移至 `js/NG/永乐视频.js` |
-| JS | `js/海龟.js` | ❌ 失效 | 1428 | 連線失敗 (HTTP 403): https://www.haigui.tv ➔ 已移至 `js/NG/海龟.js` |
-| JS | `js/爱追剧.js` | ❌ 失效 | 656 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.aizju.com ➔ 已移至 `js/NG/爱追剧.js` |
-| JS | `js/茶杯狐.js` | ❌ 失效 | 1047 | 連線失敗 (HTTP 404): https://www.cupfox.ai/ ➔ 已移至 `js/NG/茶杯狐.js` |
-| JS | `js/蛋蛋鱼.js` | ❌ 失效 | 1154 | 連線失敗 (HTTP 404): https://www.dandanyu.fun/ ➔ 已移至 `js/NG/蛋蛋鱼.js` |
-| JS | `js/金牌影院.js` | ❌ 失效 | 263 | 連線失敗 (HTTPSConnectionPool(host='hnytxj.co): https://hnytxj.com ➔ 已移至 `js/NG/金牌影院.js` |
+| JS | `js/修罗影视.js` | ❌ 失效 | 293 | 連線失敗 (HTTPSConnectionPool(host='www.xlys0): https://www.xlys02.com ➔ 已移至 `js/NG/修罗影视.js` |
+| JS | `js/剧圈圈.js` | ❌ 失效 | 1606 | 連線失敗 (HTTP 404): https://www.jqqzx.top ➔ 已移至 `js/NG/剧圈圈.js` |
+| JS | `js/剧多多.js` | ❌ 失效 | 1681 | 連線失敗 (HTTP 404): https://www.jddzx.cc ➔ 已移至 `js/NG/剧多多.js` |
+| JS | `js/厂长资源.js` | ❌ 失效 | 1018 | 連線失敗 (HTTP 403): https://www.czzymovie.com/ ➔ 已移至 `js/NG/厂长资源.js` |
+| JS | `js/快点播.js` | ❌ 失效 | 1812 | 連線失敗 (HTTP 404): https://www.quickvod.fun/ ➔ 已移至 `js/NG/快点播.js` |
+| JS | `js/永乐视频.js` | ❌ 失效 | 10045 | 連線失敗 (HTTPSConnectionPool(host='www.ylys.): https://www.ylys.tv ➔ 已移至 `js/NG/永乐视频.js` |
+| JS | `js/海龟.js` | ❌ 失效 | 688 | 連線失敗 (HTTP 403): https://www.haigui.tv ➔ 已移至 `js/NG/海龟.js` |
+| JS | `js/爱追剧.js` | ❌ 失效 | 794 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.aizju.com ➔ 已移至 `js/NG/爱追剧.js` |
+| JS | `js/茶杯狐.js` | ❌ 失效 | 1503 | 連線失敗 (HTTP 404): https://www.cupfox.ai/ ➔ 已移至 `js/NG/茶杯狐.js` |
+| JS | `js/蛋蛋鱼.js` | ❌ 失效 | 1504 | 連線失敗 (HTTP 404): https://www.dandanyu.fun/ ➔ 已移至 `js/NG/蛋蛋鱼.js` |
+| JS | `js/金牌影院.js` | ❌ 失效 | 277 | 連線失敗 (HTTPSConnectionPool(host='hnytxj.co): https://hnytxj.com ➔ 已移至 `js/NG/金牌影院.js` |
 | JS | `js/锦鲤短剧.js` | ❌ 失效 | 125 | 連線失敗 (HTTPSConnectionPool(host='api.jinli): https://api.jinlidj.com ➔ 已移至 `js/NG/锦鲤短剧.js` |
 | JS | `js/123av.user.js` | ❌ 異常 | 0 | 未偵測到有效網站 URL ➔ 已移至 `js/NG/123av.user.js` |
 | JS | `js/cheerio.min.js` | ❌ 異常 | 0 | 未偵測到有效網站 URL ➔ 已移至 `js/NG/cheerio.min.js` |
@@ -126,122 +126,122 @@
 | JS | `js/xiaosa/js/采集之王.js` | ❌ 異常 | 0 | 未偵測到有效網站 URL ➔ 已移至 `js/xiaosa/js/NG/采集之王.js` |
 | JS | `js/xojav.user.js` | ❌ 異常 | 0 | 未偵測到有效網站 URL ➔ 已移至 `js/NG/xojav.user.js` |
 | JS | `js/模板.js` | ❌ 異常 | 0 | 未偵測到有效網站 URL ➔ 已移至 `js/NG/模板.js` |
-| Python | `py/4K影院.py` | ⚠️ 站點存活(載入受限) | 517 | 站點可連線 (HTTP 200): https://www.4kvm.net |
-| Python | `py/LIVES.py` | ⚠️ 站點存活(載入受限) | 130 | 站點可連線 (HTTP 200): https://www.huya.com |
-| Python | `py/Mang.py` | ⚠️ 站點存活(載入受限) | 343 | 站點可連線 (HTTP 200): https://www.mgtv.com |
-| Python | `py/Phb.py` | ⚠️ 站點存活(載入受限) | 1300 | 站點可連線 (HTTP 200): https://www.pornhub.com |
-| Python | `py/Xhm.py` | ⚠️ 站點存活(載入受限) | 566 | 站點可連線 (HTTP 200): https://xhamster.com |
-| Python | `py/Xvd.py` | ⚠️ 站點存活(載入受限) | 1194 | 站點可連線 (HTTP 200): https://www.xvideos.com |
-| Python | `py/actor.py` | ⚠️ 站點存活(載入受限) | 1052 | 站點可連線 (HTTP 200): https://www.youku.com |
-| Python | `py/aigua.py` | ⚠️ 站點存活(載入受限) | 2722 | 站點可連線 (HTTP 200): https://aigua8.com |
-| Python | `py/aikanbot.py` | ⚠️ 站點存活(載入受限) | 323 | 站點可連線 (HTTP 200): https://www1.aikanbot.com |
-| Python | `py/bubuzhuiju.py` | ⚠️ 站點存活(載入受限) | 130 | 站點可連線 (HTTP 200): https://323433ssdfd.top |
-| Python | `py/ddmf.py` | ⚠️ 站點存活(載入受限) | 1083 | 站點可連線 (HTTP 200): https://www.ddmf.net |
-| Python | `py/dsystv.py` | ⚠️ 站點存活(載入受限) | 119 | 站點可連線 (HTTP 200): https://dsystv.com |
-| Python | `py/duoduo.py` | ⚠️ 站點存活(載入受限) | 148 | 站點可連線 (HTTP 200): https://duoduosdf12223234334.top |
-| Python | `py/fqdm.py` | ⚠️ 站點存活(載入受限) | 207 | 站點可連線 (HTTP 200): https://www.fqdm.cc |
-| Python | `py/goldmedal.py` | ⚠️ 站點存活(載入受限) | 3976 | 站點可連線 (HTTP 200): https://www.x8kb9k8.com |
-| Python | `py/guazi.py` | ⚠️ 站點存活(載入受限) | 946 | 站點可連線 (HTTP 200): https://apinew.uozvr.com |
-| Python | `py/hongguo_fixed.py` | ⚠️ 站點存活(載入受限) | 1993 | 站點可連線 (HTTP 200): https://www.hongguoapp.cn |
-| Python | `py/huavod.py` | ⚠️ 站點存活(載入受限) | 448 | 站點可連線 (HTTP 200): https://huavod.com |
-| Python | `py/jieyingshi.py` | ⚠️ 站點存活(載入受限) | 1688 | 站點可連線 (HTTP 200): https://www.hkybqufgh.com |
-| Python | `py/kkys.py` | ⚠️ 站點存活(載入受限) | 1454 | 站點可連線 (HTTP 200): https://www.kkys20.com |
-| Python | `py/like.py` | ⚠️ 站點存活(載入受限) | 203 | 站點可連線 (HTTP 200): https://www.iqiyi.com |
-| Python | `py/mifun.py` | ⚠️ 站點存活(載入受限) | 189 | 站點可連線 (HTTP 200): https://getcn.mymifun.com |
-| Python | `py/oule.py` | ⚠️ 站點存活(載入受限) | 139 | 站點可連線 (HTTP 200): https://www.olevod.one |
-| Python | `py/pianku4k.py` | ⚠️ 站點存活(載入受限) | 303 | 站點可連線 (HTTP 200): https://4k01.pianku.online |
-| Python | `py/ppnix.py` | ⚠️ 站點存活(載入受限) | 336 | 站點可連線 (HTTP 200): https://www.ppnix.com |
-| Python | `py/qiyoudy.py` | ⚠️ 站點存活(載入受限) | 163 | 站點可連線 (HTTP 200): http://www.qiyoudy2.com |
-| Python | `py/ysttv.py` | ⚠️ 站點存活(載入受限) | 464 | 站點可連線 (HTTP 200): http://ysttv.com |
-| Python | `py/ytb.py` | ⚠️ 站點存活(載入受限) | 354 | 站點可連線 (HTTP 200): https://www.youtube.com |
-| Python | `py/ytbzb.py` | ⚠️ 站點存活(載入受限) | 273 | 站點可連線 (HTTP 200): https://www.youtube.com |
-| Python | `py/yysub.py` | ⚠️ 站點存活(載入受限) | 448 | 站點可連線 (HTTP 200): https://m.yysub.cc |
-| Python | `py/两个BT.py` | ⚠️ 站點存活(載入受限) | 516 | 站點可連線 (HTTP 200): https://www.bttwoo.com |
-| Python | `py/优酷视频.py` | ⚠️ 站點存活(載入受限) | 759 | 站點可連線 (HTTP 200): https://www.youku.com |
-| Python | `py/哔哩直播.py` | ⚠️ 站點存活(載入受限) | 548 | 站點可連線 (HTTP 200): https://search.bilibili.com |
-| Python | `py/哔哩视频.py` | ⚠️ 站點存活(載入受限) | 971 | 站點可連線 (HTTP 200): https://api.bilibili.com/pgc/season/index/result?order=2&sort=0&pagesize=20&type=1&st={}&season_type={}&page={} |
-| Python | `py/央视影视.py` | ⚠️ 站點存活(載入受限) | 1229 | 站點可連線 (HTTP 200): https://api.cntv.cn/NewVideo/getVideoListByColumn?{0}&n=20&sort=desc&mode=0&serviceId=tvcctv&t=json |
-| Python | `py/奇优动漫.py` | ⚠️ 站點存活(載入受限) | 105 | 站點可連線 (HTTP 200): http://qiyoudy5.com/search.php |
-| Python | `py/奇库影视.py` | ⚠️ 站點存活(載入受限) | 654 | 站點可連線 (HTTP 200): https://qkys.me |
-| Python | `py/小苹果APP.py` | ⚠️ 站點存活(載入受限) | 132 | 站點可連線 (HTTP 200): http://item.xpgtv.com |
-| Python | `py/小苹果影视.py` | ⚠️ 站點存活(載入受限) | 351 | 站點可連線 (HTTP 200): http://item.xpgcom.com |
-| Python | `py/广东荔枝.py` | ⚠️ 站點存活(載入受限) | 1076 | 站點可連線 (HTTP 200): https://www.gdtv.cn |
-| Python | `py/爱奇艺.py` | ⚠️ 站點存活(載入受限) | 560 | 站點可連線 (HTTP 200): https://www.iqiyi.com |
-| Python | `py/爱瓜影视.py` | ⚠️ 站點存活(載入受限) | 172 | 站點可連線 (HTTP 200): https://tvapi211.magicetech.com |
-| Python | `py/球球.py` | ⚠️ 站點存活(載入受限) | 262 | 站點可連線 (HTTP 200): https://kzb29rda.com |
-| Python | `py/瓜子.py` | ⚠️ 站點存活(載入受限) | 767 | 站點可連線 (HTTP 200): https://api.w32z7vtd.com |
-| Python | `py/界影视.py` | ⚠️ 站點存活(載入受限) | 2323 | 站點可連線 (HTTP 200): https://www.hkybqufgh.com |
-| Python | `py/盘友圈.py` | ⚠️ 站點存活(載入受限) | 120 | 站點可連線 (HTTP 200): https://panyq.com |
-| Python | `py/粤漫.py` | ⚠️ 站點存活(載入受限) | 791 | 站點可連線 (HTTP 200): https://www.ymvid.com |
-| Python | `py/网络直播.py` | ⚠️ 站點存活(載入受限) | 852 | 站點可連線 (HTTP 200): https://www.huya.com |
-| Python | `py/芒果视频.py` | ⚠️ 站點存活(載入受限) | 230 | 站點可連線 (HTTP 200): https://www.mgtv.com |
-| Python | `py/饭团影视.py` | ⚠️ 站點存活(載入受限) | 149 | 站點可連線 (HTTP 200): https://fantuansjz.com |
-| Python | `py/8kvod.py` | ✅ 正常 | 178 | homeContent 響應成功 |
-| Python | `py/apples.py` | ✅ 正常 | 25 | homeContent 響應成功 |
-| Python | `py/hongguo.py` | ✅ 正常 | 2226 | homeContent 響應成功 |
-| Python | `py/juok3.py` | ✅ 正常 | 71 | homeContent 響應成功 |
+| Python | `py/4K影院.py` | ⚠️ 站點存活(載入受限) | 592 | 站點可連線 (HTTP 200): https://www.4kvm.net |
+| Python | `py/LIVES.py` | ⚠️ 站點存活(載入受限) | 650 | 站點可連線 (HTTP 200): https://www.huya.com |
+| Python | `py/Mang.py` | ⚠️ 站點存活(載入受限) | 417 | 站點可連線 (HTTP 200): https://www.mgtv.com |
+| Python | `py/Phb.py` | ⚠️ 站點存活(載入受限) | 1031 | 站點可連線 (HTTP 200): https://www.pornhub.com |
+| Python | `py/Xhm.py` | ⚠️ 站點存活(載入受限) | 535 | 站點可連線 (HTTP 200): https://xhamster.com |
+| Python | `py/Xvd.py` | ⚠️ 站點存活(載入受限) | 849 | 站點可連線 (HTTP 200): https://www.xvideos.com |
+| Python | `py/actor.py` | ⚠️ 站點存活(載入受限) | 1134 | 站點可連線 (HTTP 200): https://www.youku.com |
+| Python | `py/aigua.py` | ⚠️ 站點存活(載入受限) | 2427 | 站點可連線 (HTTP 200): https://aigua8.com |
+| Python | `py/aikanbot.py` | ⚠️ 站點存活(載入受限) | 202 | 站點可連線 (HTTP 200): https://www1.aikanbot.com |
+| Python | `py/bubuzhuiju.py` | ⚠️ 站點存活(載入受限) | 523 | 站點可連線 (HTTP 200): https://323433ssdfd.top |
+| Python | `py/ddmf.py` | ⚠️ 站點存活(載入受限) | 647 | 站點可連線 (HTTP 200): https://www.ddmf.net |
+| Python | `py/dsystv.py` | ⚠️ 站點存活(載入受限) | 176 | 站點可連線 (HTTP 200): https://dsystv.com |
+| Python | `py/duoduo.py` | ⚠️ 站點存活(載入受限) | 502 | 站點可連線 (HTTP 200): https://duoduosdf12223234334.top |
+| Python | `py/fqdm.py` | ⚠️ 站點存活(載入受限) | 960 | 站點可連線 (HTTP 200): https://www.fqdm.cc |
+| Python | `py/goldmedal.py` | ⚠️ 站點存活(載入受限) | 5541 | 站點可連線 (HTTP 200): https://www.x8kb9k8.com |
+| Python | `py/guazi.py` | ⚠️ 站點存活(載入受限) | 1232 | 站點可連線 (HTTP 200): https://apinew.uozvr.com |
+| Python | `py/hongguo_fixed.py` | ⚠️ 站點存活(載入受限) | 1986 | 站點可連線 (HTTP 200): https://www.hongguoapp.cn |
+| Python | `py/huavod.py` | ⚠️ 站點存活(載入受限) | 371 | 站點可連線 (HTTP 200): https://huavod.com |
+| Python | `py/jieyingshi.py` | ⚠️ 站點存活(載入受限) | 1870 | 站點可連線 (HTTP 200): https://www.hkybqufgh.com |
+| Python | `py/kkys.py` | ⚠️ 站點存活(載入受限) | 1165 | 站點可連線 (HTTP 200): https://www.kkys20.com |
+| Python | `py/like.py` | ⚠️ 站點存活(載入受限) | 220 | 站點可連線 (HTTP 200): https://www.iqiyi.com |
+| Python | `py/mifun.py` | ⚠️ 站點存活(載入受限) | 185 | 站點可連線 (HTTP 200): https://getcn.mymifun.com |
+| Python | `py/oule.py` | ⚠️ 站點存活(載入受限) | 635 | 站點可連線 (HTTP 200): https://www.olevod.one |
+| Python | `py/pianku4k.py` | ⚠️ 站點存活(載入受限) | 414 | 站點可連線 (HTTP 200): https://4k01.pianku.online |
+| Python | `py/ppnix.py` | ⚠️ 站點存活(載入受限) | 274 | 站點可連線 (HTTP 200): https://www.ppnix.com |
+| Python | `py/qiyoudy.py` | ⚠️ 站點存活(載入受限) | 187 | 站點可連線 (HTTP 200): http://www.qiyoudy2.com |
+| Python | `py/yangguang.py` | ⚠️ 站點存活(載入受限) | 663 | 站點可連線 (HTTP 200): https://www.yangguangbd.com |
+| Python | `py/ysttv.py` | ⚠️ 站點存活(載入受限) | 525 | 站點可連線 (HTTP 200): http://ysttv.com |
+| Python | `py/ytb.py` | ⚠️ 站點存活(載入受限) | 204 | 站點可連線 (HTTP 200): https://www.youtube.com |
+| Python | `py/ytbzb.py` | ⚠️ 站點存活(載入受限) | 175 | 站點可連線 (HTTP 200): https://www.youtube.com |
+| Python | `py/yysub.py` | ⚠️ 站點存活(載入受限) | 694 | 站點可連線 (HTTP 200): https://m.yysub.cc |
+| Python | `py/两个BT.py` | ⚠️ 站點存活(載入受限) | 756 | 站點可連線 (HTTP 200): https://www.bttwoo.com |
+| Python | `py/优酷视频.py` | ⚠️ 站點存活(載入受限) | 898 | 站點可連線 (HTTP 200): https://www.youku.com |
+| Python | `py/哔哩直播.py` | ⚠️ 站點存活(載入受限) | 553 | 站點可連線 (HTTP 200): https://search.bilibili.com |
+| Python | `py/哔哩视频.py` | ⚠️ 站點存活(載入受限) | 719 | 站點可連線 (HTTP 200): https://api.bilibili.com/pgc/season/index/result?order=2&sort=0&pagesize=20&type=1&st={}&season_type={}&page={} |
+| Python | `py/央视影视.py` | ⚠️ 站點存活(載入受限) | 1176 | 站點可連線 (HTTP 200): https://api.cntv.cn/NewVideo/getVideoListByColumn?{0}&n=20&sort=desc&mode=0&serviceId=tvcctv&t=json |
+| Python | `py/奇优动漫.py` | ⚠️ 站點存活(載入受限) | 223 | 站點可連線 (HTTP 200): http://qiyoudy5.com/search.php |
+| Python | `py/奇库影视.py` | ⚠️ 站點存活(載入受限) | 2523 | 站點可連線 (HTTP 200): https://qkys.me |
+| Python | `py/小苹果APP.py` | ⚠️ 站點存活(載入受限) | 255 | 站點可連線 (HTTP 200): http://item.xpgtv.com |
+| Python | `py/小苹果影视.py` | ⚠️ 站點存活(載入受限) | 457 | 站點可連線 (HTTP 200): http://item.xpgcom.com |
+| Python | `py/广东荔枝.py` | ⚠️ 站點存活(載入受限) | 1113 | 站點可連線 (HTTP 200): https://www.gdtv.cn |
+| Python | `py/爱奇艺.py` | ⚠️ 站點存活(載入受限) | 607 | 站點可連線 (HTTP 200): https://www.iqiyi.com |
+| Python | `py/爱瓜影视.py` | ⚠️ 站點存活(載入受限) | 131 | 站點可連線 (HTTP 200): https://tvapi211.magicetech.com |
+| Python | `py/球球.py` | ⚠️ 站點存活(載入受限) | 269 | 站點可連線 (HTTP 200): https://kzb29rda.com |
+| Python | `py/瓜子.py` | ⚠️ 站點存活(載入受限) | 818 | 站點可連線 (HTTP 200): https://api.w32z7vtd.com |
+| Python | `py/界影视.py` | ⚠️ 站點存活(載入受限) | 3405 | 站點可連線 (HTTP 200): https://www.hkybqufgh.com |
+| Python | `py/盘友圈.py` | ⚠️ 站點存活(載入受限) | 217 | 站點可連線 (HTTP 200): https://panyq.com |
+| Python | `py/粤漫.py` | ⚠️ 站點存活(載入受限) | 955 | 站點可連線 (HTTP 200): https://www.ymvid.com |
+| Python | `py/网络直播.py` | ⚠️ 站點存活(載入受限) | 28 | 站點可連線 (HTTP 200): https://www.huya.com |
+| Python | `py/芒果视频.py` | ⚠️ 站點存活(載入受限) | 31 | 站點可連線 (HTTP 200): https://www.mgtv.com |
+| Python | `py/饭团影视.py` | ⚠️ 站點存活(載入受限) | 243 | 站點可連線 (HTTP 200): https://fantuansjz.com |
+| Python | `py/8kvod.py` | ✅ 正常 | 327 | homeContent 響應成功 |
+| Python | `py/apples.py` | ✅ 正常 | 21 | homeContent 響應成功 |
+| Python | `py/hongguo.py` | ✅ 正常 | 561 | homeContent 響應成功 |
+| Python | `py/juok3.py` | ✅ 正常 | 5 | homeContent 響應成功 |
 | Python | `py/juzong.py` | ✅ 正常 | 3 | homeContent 響應成功 |
-| Python | `py/libvio.py` | ✅ 正常 | 557 | homeContent 響應成功 |
-| Python | `py/maple.py` | ✅ 正常 | 9 | homeContent 響應成功 |
-| Python | `py/ruyishipin.py` | ✅ 正常 | 7383 | homeContent 響應成功 |
-| Python | `py/shortfilm.py` | ✅ 正常 | 5572 | homeContent 響應成功 |
-| Python | `py/wxty.py` | ✅ 正常 | 3 | homeContent 響應成功 |
-| Python | `py/yangshipin.py` | ✅ 正常 | 32 | homeContent 響應成功 |
-| Python | `py/yinhuaone.py` | ✅ 正常 | 1093 | homeContent 響應成功 |
-| Python | `py/偷乐短剧.py` | ✅ 正常 | 287 | homeContent 響應成功 |
-| Python | `py/河马短剧.py` | ✅ 正常 | 2133 | homeContent 響應成功 |
-| Python | `py/蓝莓短剧.py` | ✅ 正常 | 1173 | homeContent 響應成功 |
-| Python | `py/4KAV.py` | ❌ 失效 | 255 | 連線失敗 (HTTP 403): https://4k-av.com ➔ 已移至 `py/NG/4KAV.py` |
-| Python | `py/Hanime.py` | ❌ 失效 | 266 | 連線失敗 (HTTPSConnectionPool(host='hanime1.b): https://hanime1.best ➔ 已移至 `py/NG/Hanime.py` |
-| Python | `py/dandanqi.py` | ❌ 失效 | 1105 | 連線失敗 (HTTP 404): https://www.dandanqi.cc ➔ 已移至 `py/NG/dandanqi.py` |
-| Python | `py/dantatv.py` | ❌ 失效 | 10127 | 連線失敗 (HTTPSConnectionPool(host='www.danta): https://www.dantatv.cc ➔ 已移至 `py/NG/dantatv.py` |
-| Python | `py/guowaiju.py` | ❌ 失效 | 410 | 連線失敗 (('Connection aborted.', ConnectionR): https://guowaiju.com ➔ 已移至 `py/NG/guowaiju.py` |
-| Python | `py/hitvAPP.py` | ❌ 失效 | 414 | 連線失敗 (HTTPSConnectionPool(host='wys.upfuh): https://wys.upfuhn.com ➔ 已移至 `py/NG/hitvAPP.py` |
-| Python | `py/lavAPP.py` | ❌ 失效 | 82 | 連線失敗 (HTTPConnectionPool(host='sir_new.ti): http://sir_new.tiansexyl.tv ➔ 已移至 `py/NG/lavAPP.py` |
-| Python | `py/mioaying影视.py` | ❌ 失效 | 10025 | 連線失敗 (HTTPConnectionPool(host='zero.mitot): http://zero.mitotv.com ➔ 已移至 `py/NG/mioaying影视.py` |
-| Python | `py/ptt_red.py` | ❌ 失效 | 402 | 連線失敗 (HTTP 403): https://ptt.red ➔ 已移至 `py/NG/ptt_red.py` |
-| Python | `py/py_aigua.py` | ❌ 失效 | 1238 | 連線失敗 (HTTPSConnectionPool(host='aigua1.co): https://aigua1.com ➔ 已移至 `py/NG/py_aigua.py` |
-| Python | `py/py_jianpian.py` | ❌ 失效 | 1427 | 連線失敗 (HTTPSConnectionPool(host='ev5356.97): https://ev5356.970xw.com ➔ 已移至 `py/NG/py_jianpian.py` |
-| Python | `py/saohuo.py` | ❌ 失效 | 923 | 連線失敗 (HTTP 522): https://shdy5.us ➔ 已移至 `py/NG/saohuo.py` |
-| Python | `py/shanzha.py` | ❌ 失效 | 10150 | 連線失敗 (HTTPConnectionPool(host='qkys.qukan): http://qkys.qukanwh.com ➔ 已移至 `py/NG/shanzha.py` |
-| Python | `py/ssjh.py` | ❌ 失效 | 852 | 連線失敗 (HTTP 404): http://api.hclyz.com:81/mf ➔ 已移至 `py/NG/ssjh.py` |
-| Python | `py/wbbb.py` | ❌ 失效 | 1151 | 連線失敗 (HTTP 403): https://wbbb1.com ➔ 已移至 `py/NG/wbbb.py` |
-| Python | `py/xlys.py` | ❌ 失效 | 10177 | 連線失敗 (HTTPSConnectionPool(host='v.xl.in.u): https://v.xl.in.ua ➔ 已移至 `py/NG/xlys.py` |
-| Python | `py/yangguang.py` | ❌ 失效 | 10078 | 連線失敗 (HTTPSConnectionPool(host='www.yangg): https://www.yangguangbd.com ➔ 已移至 `py/NG/yangguang.py` |
-| Python | `py/yunduo.py` | ❌ 失效 | 18 | 連線失敗 (HTTPConnectionPool(host='154.21.198): http://154.21.198.181:8002 ➔ 已移至 `py/NG/yunduo.py` |
-| Python | `py/yymp3.py` | ❌ 失效 | 10123 | 連線失敗 (HTTPSConnectionPool(host='www.yymp3): https://www.yymp3.com ➔ 已移至 `py/NG/yymp3.py` |
-| Python | `py/农民影视.py` | ❌ 失效 | 1369 | 連線失敗 (HTTPSConnectionPool(host='www.nmdvd): https://www.nmdvd.com ➔ 已移至 `py/NG/农民影视.py` |
-| Python | `py/剧多短剧.py` | ❌ 失效 | 10015 | 連線失敗 (HTTPConnectionPool(host='192.151.24): http://192.151.245.34:8089 ➔ 已移至 `py/NG/剧多短剧.py` |
-| Python | `py/剧多短剧APP.py` | ❌ 失效 | 10014 | 連線失敗 (HTTPConnectionPool(host='192.151.24): http://192.151.245.34:8089 ➔ 已移至 `py/NG/剧多短剧APP.py` |
-| Python | `py/剧粑粑影视.py` | ❌ 失效 | 1117 | 連線失敗 (HTTP 404): https://www.jubaba.vip ➔ 已移至 `py/NG/剧粑粑影视.py` |
-| Python | `py/嗨皮影视.py` | ❌ 失效 | 261 | 連線失敗 (HTTPSConnectionPool(host='wys.upfuh): https://wys.upfuhn.com ➔ 已移至 `py/NG/嗨皮影视.py` |
-| Python | `py/嗷呜动漫.py` | ❌ 失效 | 752 | 連線失敗 (HTTPSConnectionPool(host='www.aowu.): https://www.aowu.tv ➔ 已移至 `py/NG/嗷呜动漫.py` |
-| Python | `py/国外剧.py` | ❌ 失效 | 475 | 連線失敗 (('Connection aborted.', ConnectionR): https://guowaiju.com ➔ 已移至 `py/NG/国外剧.py` |
-| Python | `py/奇迹影视.py` | ❌ 失效 | 417 | 連線失敗 (HTTP 403): https://www.qj1080.top ➔ 已移至 `py/NG/奇迹影视.py` |
-| Python | `py/好帅短剧.py` | ❌ 失效 | 776 | 連線失敗 (HTTPSConnectionPool(host='www.nhsyy): https://www.nhsyy.com ➔ 已移至 `py/NG/好帅短剧.py` |
-| Python | `py/小熊猫影视.py` | ❌ 失效 | 10017 | 連線失敗 (HTTPConnectionPool(host='220.231.14): http://220.231.146.94:6261 ➔ 已移至 `py/NG/小熊猫影视.py` |
-| Python | `py/小红影视.py` | ❌ 失效 | 311 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.xiaohys.com ➔ 已移至 `py/NG/小红影视.py` |
-| Python | `py/小红薯APP.py` | ❌ 失效 | 418 | 連線失敗 (HTTP 403): https://jhfkdnov21vfd.dyfcbkggxn.work ➔ 已移至 `py/NG/小红薯APP.py` |
-| Python | `py/恋鱼影视.py` | ❌ 失效 | 10014 | 連線失敗 (HTTPConnectionPool(host='47.122.22.): http://47.122.22.78 ➔ 已移至 `py/NG/恋鱼影视.py` |
-| Python | `py/推特APP.py` | ❌ 失效 | 425 | 連線失敗 (HTTP 404): https://d1frehx187fm2c.cloudfront.net/api/user/traveler ➔ 已移至 `py/NG/推特APP.py` |
-| Python | `py/旺旺影视.py` | ❌ 失效 | 1428 | 連線失敗 (HTTPSConnectionPool(host='www.nmdvd): https://www.nmdvd.com ➔ 已移至 `py/NG/旺旺影视.py` |
-| Python | `py/柯南影视.py` | ❌ 失效 | 1844 | 連線失敗 (HTTP 520): https://www.knvod.com ➔ 已移至 `py/NG/柯南影视.py` |
-| Python | `py/浴火社APP.py` | ❌ 失效 | 82 | 連線失敗 (HTTPSConnectionPool(host='lulu-api-): https://lulu-api-92mizw.jcdwn.com ➔ 已移至 `py/NG/浴火社APP.py` |
-| Python | `py/海马影视.py` | ❌ 失效 | 62 | 連線失敗 (HTTPConnectionPool(host='w.dcmovie.): http://w.dcmovie.top ➔ 已移至 `py/NG/海马影视.py` |
-| Python | `py/火车影视.py` | ❌ 失效 | 156 | 連線失敗 (HTTP 400): https://dns.alidns.com/dns-query ➔ 已移至 `py/NG/火车影视.py` |
-| Python | `py/爱看短剧.py` | ❌ 失效 | 10006 | 連線失敗 (HTTPConnectionPool(host='192.151.24): http://192.151.245.34:8089 ➔ 已移至 `py/NG/爱看短剧.py` |
-| Python | `py/甜圈短剧.py` | ❌ 失效 | 199 | 連線失敗 (HTTPSConnectionPool(host='mov.cengu): https://mov.cenguigui.cn ➔ 已移至 `py/NG/甜圈短剧.py` |
-| Python | `py/米盘搜.py` | ❌ 失效 | 405 | 連線失敗 (HTTPConnectionPool(host='www.misoso): http://www.misoso.cc ➔ 已移至 `py/NG/米盘搜.py` |
-| Python | `py/红果网页.py` | ❌ 失效 | 226 | 連線失敗 (HTTP 403): https://www.hongguodj.cc ➔ 已移至 `py/NG/红果网页.py` |
-| Python | `py/绝对影视.py` | ❌ 失效 | 451 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.jdys.art ➔ 已移至 `py/NG/绝对影视.py` |
-| Python | `py/美帕APP.py` | ❌ 失效 | 158 | 連線失敗 (HTTPSConnectionPool(host='g.c494.co): https://g.c494.com ➔ 已移至 `py/NG/美帕APP.py` |
-| Python | `py/美帕影视.py` | ❌ 失效 | 132 | 連線失敗 (HTTPSConnectionPool(host='g.c494.co): https://g.c494.com ➔ 已移至 `py/NG/美帕影视.py` |
-| Python | `py/胖虎APP.py` | ❌ 失效 | 10098 | 連線失敗 (HTTPConnectionPool(host='sm.physkan): http://sm.physkan.top:3389 ➔ 已移至 `py/NG/胖虎APP.py` |
-| Python | `py/茶杯狐影视.py` | ❌ 失效 | 266 | 連線失敗 (HTTPSConnectionPool(host='cupfoxys.): https://cupfoxys.cc ➔ 已移至 `py/NG/茶杯狐影视.py` |
-| Python | `py/边缘影视.py` | ❌ 失效 | 1829 | 連線失敗 (HTTP 403): https://bianyuan001.oss-cn-beijing.aliyuncs.com/huidu1.0.0.json ➔ 已移至 `py/NG/边缘影视.py` |
-| Python | `py/零度影视.py` | ❌ 失效 | 1414 | 連線失敗 (HTTP 403): http://ldys.sq1005.top ➔ 已移至 `py/NG/零度影视.py` |
-| Python | `py/骚火影视.py` | ❌ 失效 | 467 | 連線失敗 (HTTP 522): https://shdy2.com ➔ 已移至 `py/NG/骚火影视.py` |
-| Python | `py/高清电影.py` | ❌ 失效 | 485 | 連線失敗 (HTTPSConnectionPool(host='www.gaoqi): https://www.gaoqing888.com ➔ 已移至 `py/NG/高清电影.py` |
+| Python | `py/libvio.py` | ✅ 正常 | 1254 | homeContent 響應成功 |
+| Python | `py/maple.py` | ✅ 正常 | 100 | homeContent 響應成功 |
+| Python | `py/ruyishipin.py` | ✅ 正常 | 13995 | homeContent 響應成功 |
+| Python | `py/shortfilm.py` | ✅ 正常 | 4368 | homeContent 響應成功 |
+| Python | `py/wxty.py` | ✅ 正常 | 4 | homeContent 響應成功 |
+| Python | `py/yangshipin.py` | ✅ 正常 | 44 | homeContent 響應成功 |
+| Python | `py/yinhuaone.py` | ✅ 正常 | 1101 | homeContent 響應成功 |
+| Python | `py/偷乐短剧.py` | ✅ 正常 | 358 | homeContent 響應成功 |
+| Python | `py/河马短剧.py` | ✅ 正常 | 2271 | homeContent 響應成功 |
+| Python | `py/蓝莓短剧.py` | ✅ 正常 | 1437 | homeContent 響應成功 |
+| Python | `py/4KAV.py` | ❌ 失效 | 431 | 連線失敗 (HTTP 403): https://4k-av.com ➔ 已移至 `py/NG/4KAV.py` |
+| Python | `py/Hanime.py` | ❌ 失效 | 284 | 連線失敗 (HTTPSConnectionPool(host='hanime1.b): https://hanime1.best ➔ 已移至 `py/NG/Hanime.py` |
+| Python | `py/dandanqi.py` | ❌ 失效 | 1520 | 連線失敗 (HTTP 404): https://www.dandanqi.cc ➔ 已移至 `py/NG/dandanqi.py` |
+| Python | `py/dantatv.py` | ❌ 失效 | 10131 | 連線失敗 (HTTPSConnectionPool(host='www.danta): https://www.dantatv.cc ➔ 已移至 `py/NG/dantatv.py` |
+| Python | `py/guowaiju.py` | ❌ 失效 | 512 | 連線失敗 (('Connection aborted.', ConnectionR): https://guowaiju.com ➔ 已移至 `py/NG/guowaiju.py` |
+| Python | `py/hitvAPP.py` | ❌ 失效 | 22 | 連線失敗 (HTTPSConnectionPool(host='wys.upfuh): https://wys.upfuhn.com ➔ 已移至 `py/NG/hitvAPP.py` |
+| Python | `py/lavAPP.py` | ❌ 失效 | 38 | 連線失敗 (HTTPConnectionPool(host='sir_new.ti): http://sir_new.tiansexyl.tv ➔ 已移至 `py/NG/lavAPP.py` |
+| Python | `py/mioaying影视.py` | ❌ 失效 | 10087 | 連線失敗 (HTTPConnectionPool(host='zero.mitot): http://zero.mitotv.com ➔ 已移至 `py/NG/mioaying影视.py` |
+| Python | `py/ptt_red.py` | ❌ 失效 | 500 | 連線失敗 (HTTP 403): https://ptt.red ➔ 已移至 `py/NG/ptt_red.py` |
+| Python | `py/py_aigua.py` | ❌ 失效 | 1606 | 連線失敗 (HTTPSConnectionPool(host='aigua1.co): https://aigua1.com ➔ 已移至 `py/NG/py_aigua.py` |
+| Python | `py/py_jianpian.py` | ❌ 失效 | 1933 | 連線失敗 (HTTPSConnectionPool(host='ev5356.97): https://ev5356.970xw.com ➔ 已移至 `py/NG/py_jianpian.py` |
+| Python | `py/saohuo.py` | ❌ 失效 | 706 | 連線失敗 (HTTP 522): https://shdy5.us ➔ 已移至 `py/NG/saohuo.py` |
+| Python | `py/shanzha.py` | ❌ 失效 | 10109 | 連線失敗 (HTTPConnectionPool(host='qkys.qukan): http://qkys.qukanwh.com ➔ 已移至 `py/NG/shanzha.py` |
+| Python | `py/ssjh.py` | ❌ 失效 | 1599 | 連線失敗 (HTTP 404): http://api.hclyz.com:81/mf ➔ 已移至 `py/NG/ssjh.py` |
+| Python | `py/wbbb.py` | ❌ 失效 | 1621 | 連線失敗 (HTTP 403): https://wbbb1.com ➔ 已移至 `py/NG/wbbb.py` |
+| Python | `py/xlys.py` | ❌ 失效 | 10340 | 連線失敗 (HTTPSConnectionPool(host='v.xl.in.u): https://v.xl.in.ua ➔ 已移至 `py/NG/xlys.py` |
+| Python | `py/yunduo.py` | ❌ 失效 | 78 | 連線失敗 (HTTPConnectionPool(host='154.21.198): http://154.21.198.181:8002 ➔ 已移至 `py/NG/yunduo.py` |
+| Python | `py/yymp3.py` | ❌ 失效 | 10080 | 連線失敗 (HTTPSConnectionPool(host='www.yymp3): https://www.yymp3.com ➔ 已移至 `py/NG/yymp3.py` |
+| Python | `py/农民影视.py` | ❌ 失效 | 1151 | 連線失敗 (HTTPSConnectionPool(host='www.nmdvd): https://www.nmdvd.com ➔ 已移至 `py/NG/农民影视.py` |
+| Python | `py/剧多短剧.py` | ❌ 失效 | 10111 | 連線失敗 (HTTPConnectionPool(host='192.151.24): http://192.151.245.34:8089 ➔ 已移至 `py/NG/剧多短剧.py` |
+| Python | `py/剧多短剧APP.py` | ❌ 失效 | 10010 | 連線失敗 (HTTPConnectionPool(host='192.151.24): http://192.151.245.34:8089 ➔ 已移至 `py/NG/剧多短剧APP.py` |
+| Python | `py/剧粑粑影视.py` | ❌ 失效 | 1391 | 連線失敗 (HTTP 404): https://www.jubaba.vip ➔ 已移至 `py/NG/剧粑粑影视.py` |
+| Python | `py/嗨皮影视.py` | ❌ 失效 | 389 | 連線失敗 (HTTPSConnectionPool(host='wys.upfuh): https://wys.upfuhn.com ➔ 已移至 `py/NG/嗨皮影视.py` |
+| Python | `py/嗷呜动漫.py` | ❌ 失效 | 1228 | 連線失敗 (HTTPSConnectionPool(host='www.aowu.): https://www.aowu.tv ➔ 已移至 `py/NG/嗷呜动漫.py` |
+| Python | `py/国外剧.py` | ❌ 失效 | 319 | 連線失敗 (('Connection aborted.', ConnectionR): https://guowaiju.com ➔ 已移至 `py/NG/国外剧.py` |
+| Python | `py/奇迹影视.py` | ❌ 失效 | 472 | 連線失敗 (HTTP 403): https://www.qj1080.top ➔ 已移至 `py/NG/奇迹影视.py` |
+| Python | `py/好帅短剧.py` | ❌ 失效 | 921 | 連線失敗 (HTTPSConnectionPool(host='www.nhsyy): https://www.nhsyy.com ➔ 已移至 `py/NG/好帅短剧.py` |
+| Python | `py/小熊猫影视.py` | ❌ 失效 | 10090 | 連線失敗 (HTTPConnectionPool(host='220.231.14): http://220.231.146.94:6261 ➔ 已移至 `py/NG/小熊猫影视.py` |
+| Python | `py/小红影视.py` | ❌ 失效 | 489 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.xiaohys.com ➔ 已移至 `py/NG/小红影视.py` |
+| Python | `py/小红薯APP.py` | ❌ 失效 | 321 | 連線失敗 (HTTP 403): https://jhfkdnov21vfd.dyfcbkggxn.work ➔ 已移至 `py/NG/小红薯APP.py` |
+| Python | `py/恋鱼影视.py` | ❌ 失效 | 10012 | 連線失敗 (HTTPConnectionPool(host='47.122.22.): http://47.122.22.78 ➔ 已移至 `py/NG/恋鱼影视.py` |
+| Python | `py/推特APP.py` | ❌ 失效 | 610 | 連線失敗 (HTTP 404): https://d1frehx187fm2c.cloudfront.net/api/user/traveler ➔ 已移至 `py/NG/推特APP.py` |
+| Python | `py/旺旺影视.py` | ❌ 失效 | 1443 | 連線失敗 (HTTPSConnectionPool(host='www.nmdvd): https://www.nmdvd.com ➔ 已移至 `py/NG/旺旺影视.py` |
+| Python | `py/柯南影视.py` | ❌ 失效 | 2082 | 連線失敗 (HTTP 520): https://www.knvod.com ➔ 已移至 `py/NG/柯南影视.py` |
+| Python | `py/浴火社APP.py` | ❌ 失效 | 72 | 連線失敗 (HTTPSConnectionPool(host='lulu-api-): https://lulu-api-92mizw.jcdwn.com ➔ 已移至 `py/NG/浴火社APP.py` |
+| Python | `py/海马影视.py` | ❌ 失效 | 141 | 連線失敗 (HTTPConnectionPool(host='w.dcmovie.): http://w.dcmovie.top ➔ 已移至 `py/NG/海马影视.py` |
+| Python | `py/火车影视.py` | ❌ 失效 | 438 | 連線失敗 (HTTP 400): https://dns.alidns.com/dns-query ➔ 已移至 `py/NG/火车影视.py` |
+| Python | `py/爱看短剧.py` | ❌ 失效 | 10112 | 連線失敗 (HTTPConnectionPool(host='192.151.24): http://192.151.245.34:8089 ➔ 已移至 `py/NG/爱看短剧.py` |
+| Python | `py/甜圈短剧.py` | ❌ 失效 | 341 | 連線失敗 (HTTPSConnectionPool(host='mov.cengu): https://mov.cenguigui.cn ➔ 已移至 `py/NG/甜圈短剧.py` |
+| Python | `py/米盘搜.py` | ❌ 失效 | 598 | 連線失敗 (HTTPConnectionPool(host='www.misoso): http://www.misoso.cc ➔ 已移至 `py/NG/米盘搜.py` |
+| Python | `py/红果网页.py` | ❌ 失效 | 11189 | 連線失敗 (HTTP 403): https://www.hongguodj.cc ➔ 已移至 `py/NG/红果网页.py` |
+| Python | `py/绝对影视.py` | ❌ 失效 | 822 | 連線失敗 (('Connection aborted.', ConnectionR): https://www.jdys.art ➔ 已移至 `py/NG/绝对影视.py` |
+| Python | `py/美帕APP.py` | ❌ 失效 | 26 | 連線失敗 (HTTPSConnectionPool(host='g.c494.co): https://g.c494.com ➔ 已移至 `py/NG/美帕APP.py` |
+| Python | `py/美帕影视.py` | ❌ 失效 | 92 | 連線失敗 (HTTPSConnectionPool(host='g.c494.co): https://g.c494.com ➔ 已移至 `py/NG/美帕影视.py` |
+| Python | `py/胖虎APP.py` | ❌ 失效 | 10237 | 連線失敗 (HTTPConnectionPool(host='sm.physkan): http://sm.physkan.top:3389 ➔ 已移至 `py/NG/胖虎APP.py` |
+| Python | `py/茶杯狐影视.py` | ❌ 失效 | 151 | 連線失敗 (HTTPSConnectionPool(host='cupfoxys.): https://cupfoxys.cc ➔ 已移至 `py/NG/茶杯狐影视.py` |
+| Python | `py/边缘影视.py` | ❌ 失效 | 2486 | 連線失敗 (HTTP 403): https://bianyuan001.oss-cn-beijing.aliyuncs.com/huidu1.0.0.json ➔ 已移至 `py/NG/边缘影视.py` |
+| Python | `py/零度影视.py` | ❌ 失效 | 1974 | 連線失敗 (HTTP 403): http://ldys.sq1005.top ➔ 已移至 `py/NG/零度影视.py` |
+| Python | `py/骚火影视.py` | ❌ 失效 | 679 | 連線失敗 (HTTP 522): https://shdy2.com ➔ 已移至 `py/NG/骚火影视.py` |
+| Python | `py/高清电影.py` | ❌ 失效 | 546 | 連線失敗 (HTTPSConnectionPool(host='www.gaoqi): https://www.gaoqing888.com ➔ 已移至 `py/NG/高清电影.py` |
 | Python | `py/Teng.py` | ❌ 異常 | 0 | 未偵測到有效網站 URL ➔ 已移至 `py/NG/Teng.py` |
 | Python | `py/douban.py` | ❌ 異常 | 0 | 未偵測到有效網站 URL ➔ 已移至 `py/NG/douban.py` |
 | Python | `py/douban2.py` | ❌ 異常 | 0 | 未偵測到有效網站 URL ➔ 已移至 `py/NG/douban2.py` |
